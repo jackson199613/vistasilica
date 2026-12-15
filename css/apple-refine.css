@@ -417,3 +417,12 @@ body { letter-spacing: 0; }
   /* the desktop centring transform must not apply inside the mobile menu */
   .site-header.nav-open .nav__links > li.is-open .mega { transform: none; width: auto; }
 }
+
+/* Track cards with a full-bleed photo on top (homepage + solutions overview) */
+.sol-card > .sol-card__img:first-child { margin: 0; border-radius: 0; height: 190px; }
+.sol-card > .sol-card__img:first-child img { height: 190px; }
+.sol-card > .sol-card__img:first-child + .sol-card__top { padding-top: 1.15rem; }
+.sol-grid--compact .sol-card__apps { flex: 1; margin-bottom: 1rem; }
+@media (max-width: 640px) {
+  .sol-card > .sol-card__img:first-child, .sol-card > .sol-card__img:first-child img { height: 210px; }
+}
